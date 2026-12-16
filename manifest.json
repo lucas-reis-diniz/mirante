@@ -18399,7 +18399,264 @@
           "rows_rejected": 0
         }
       ]
+    },
+    "camara-votes@233": {
+      "source": "camara",
+      "crawler": "camara-votes",
+      "crawler_version": "1.0",
+      "args": {
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "collected_at": "2026-12-16T19:28:44.425429+00:00",
+      "files": [
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoes/json/votacoes-2025.json",
+          "accessed_at": "2026-12-16T19:26:32.560957+00:00",
+          "sha256": "83c59ddb918b3db111bf1332a5822d62f2cbf577666ff690d07225c8861365d7",
+          "byte_size": 15763191,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesObjetos/json/votacoesObjetos-2025.json",
+          "accessed_at": "2026-12-16T19:26:40.306723+00:00",
+          "sha256": "09deb4a42d56e2d057454667d492195ba29a1e869a5b914668c44d182de79267",
+          "byte_size": 70119417,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesOrientacoes/json/votacoesOrientacoes-2025.json",
+          "accessed_at": "2026-12-16T19:27:07.922779+00:00",
+          "sha256": "0a4fff23018f25b7f0a05ccb95e6376dd9cc09452a096730f1ef8afaf98d9a0e",
+          "byte_size": 1882025,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/json/votacoesVotos-2025.json",
+          "accessed_at": "2026-12-16T19:27:11.648119+00:00",
+          "sha256": "fad2b2c1eb7a67871f2a8a82a578f8adf30aa6f5c1a9ba12cf68b4673b603869",
+          "byte_size": 107601948,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoes/json/votacoes-2026.json",
+          "accessed_at": "2026-12-16T19:27:56.646102+00:00",
+          "sha256": "43373f02686fc13bbd10d84692008e0ae2aa716a8d540ca8c68e31092f5a8481",
+          "byte_size": 11664756,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesObjetos/json/votacoesObjetos-2026.json",
+          "accessed_at": "2026-12-16T19:28:03.116085+00:00",
+          "sha256": "a2b0062312afde19912d7d3f5f01893b6d2644271ee03bb11a8d396a7fffb09d",
+          "byte_size": 35082812,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesOrientacoes/json/votacoesOrientacoes-2026.json",
+          "accessed_at": "2026-12-16T19:28:21.628216+00:00",
+          "sha256": "5161aa4ac408685a54386960fff23fe949ad78d54963cfe1cc52d94baa08d91d",
+          "byte_size": 1020263,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        },
+        {
+          "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/json/votacoesVotos-2026.json",
+          "accessed_at": "2026-12-16T19:28:24.687330+00:00",
+          "sha256": "14c7fde885d26cf250e552582e9325422f7f2339aefb676143663b8069011fe8",
+          "byte_size": 43804444,
+          "http_status": 200,
+          "media_type": "application/json",
+          "inner_files": {}
+        }
+      ],
+      "parses": [
+        {
+          "inner_path": "votacoes-2025.json",
+          "parser": "camara.votacoes.v1",
+          "reference_year": 2025,
+          "rows_read": 13826,
+          "rows_written": 13826,
+          "rows_rejected": 0
+        },
+        {
+          "inner_path": "votacoesObjetos-2025.json",
+          "parser": "camara.votacoes_objetos.v1",
+          "reference_year": 2025,
+          "rows_read": 102038,
+          "rows_written": 102038,
+          "rows_rejected": 0
+        },
+        {
+          "inner_path": "votacoesOrientacoes-2025.json",
+          "parser": "camara.votacoes_orientacoes.v1",
+          "reference_year": 2025,
+          "rows_read": 4947,
+          "rows_written": 3742,
+          "rows_rejected": 1205
+        },
+        {
+          "inner_path": "votacoesVotos-2025.json",
+          "parser": "camara.votacoes_votos.v1",
+          "reference_year": 2025,
+          "rows_read": 175067,
+          "rows_written": 174646,
+          "rows_rejected": 421
+        },
+        {
+          "inner_path": "votacoes-2026.json",
+          "parser": "camara.votacoes.v1",
+          "reference_year": 2026,
+          "rows_read": 10470,
+          "rows_written": 10470,
+          "rows_rejected": 0
+        },
+        {
+          "inner_path": "votacoesObjetos-2026.json",
+          "parser": "camara.votacoes_objetos.v1",
+          "reference_year": 2026,
+          "rows_read": 50437,
+          "rows_written": 50437,
+          "rows_rejected": 0
+        },
+        {
+          "inner_path": "votacoesOrientacoes-2026.json",
+          "parser": "camara.votacoes_orientacoes.v1",
+          "reference_year": 2026,
+          "rows_read": 2587,
+          "rows_written": 1867,
+          "rows_rejected": 720
+        },
+        {
+          "inner_path": "votacoesVotos-2026.json",
+          "parser": "camara.votacoes_votos.v1",
+          "reference_year": 2026,
+          "rows_read": 71301,
+          "rows_written": 70835,
+          "rows_rejected": 466
+        }
+      ]
+    },
+    "camara-ceap@234": {
+      "source": "camara",
+      "crawler": "camara-ceap",
+      "crawler_version": "1.0",
+      "args": {
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "collected_at": "2026-12-16T19:30:37.181384+00:00",
+      "files": [
+        {
+          "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+          "accessed_at": "2026-12-16T19:28:50.231688+00:00",
+          "sha256": "8e0e696a7dac165a4ca305a778e6f7d9f695116491ee55104492398b67df5462",
+          "byte_size": 6933501,
+          "http_status": 200,
+          "media_type": "application/zip",
+          "inner_files": {
+            "Ano-2025.csv": "7fd67544c611d806a8715ec5eb1745f68b00ef156962d2aa83b99454e0379ed3"
+          }
+        },
+        {
+          "url": "https://www.camara.leg.br/cotas/Ano-2026.csv.zip",
+          "accessed_at": "2026-12-16T19:29:54.796396+00:00",
+          "sha256": "71493ac4980079b186c8a8b993cf9c0932a48698a7f4a87d15cd7066d89d8f0c",
+          "byte_size": 5092901,
+          "http_status": 200,
+          "media_type": "application/zip",
+          "inner_files": {
+            "Ano-2026.csv": "085f838c450a733e4be0752ad1828ce209649c23f5b091ad5c3d185998a9c8e0"
+          }
+        }
+      ],
+      "parses": [
+        {
+          "inner_path": "Ano-2025.csv",
+          "parser": "camara.ceap.v1",
+          "reference_year": 2025,
+          "rows_read": 209097,
+          "rows_written": 209096,
+          "rows_rejected": 1
+        },
+        {
+          "inner_path": "Ano-2026.csv",
+          "parser": "camara.ceap.v1",
+          "reference_year": 2026,
+          "rows_read": 137969,
+          "rows_written": 137969,
+          "rows_rejected": 0
+        }
+      ]
+    },
+    "transparencia-sanctions@235": {
+      "source": "portal_transparencia",
+      "crawler": "transparencia-sanctions",
+      "crawler_version": "1.0",
+      "args": {
+        "snapshot": "2026-12-16"
+      },
+      "collected_at": "2026-12-16T19:31:01.053456+00:00",
+      "files": [
+        {
+          "url": "https://portaldatransparencia.gov.br/download-de-dados/ceis/20261216",
+          "accessed_at": "2026-12-16T19:30:41.649375+00:00",
+          "sha256": "ee2ae243dfb7d50d4bff9d5e189896b2abd728a4809a29f8c5167a46d2ac43aa",
+          "byte_size": 3360239,
+          "http_status": 200,
+          "media_type": "application/x-zip-compressed",
+          "inner_files": {
+            "20261216_CEIS.csv": "6ba3ed4b6039e66c118c8c9c68a8a37ac437b1485e13502a13dbc2980db211ae"
+          }
+        },
+        {
+          "url": "https://portaldatransparencia.gov.br/download-de-dados/cnep/20261216",
+          "accessed_at": "2026-12-16T19:30:59.039424+00:00",
+          "sha256": "beed934c6b44a5a776536aec3d81920047cebf7b2339eb55574d51c622cd20ee",
+          "byte_size": 211878,
+          "http_status": 200,
+          "media_type": "application/x-zip-compressed",
+          "inner_files": {
+            "20261216_CNEP.csv": "ca92394122c4d979ea5de848355231259bea840c7f5d63cdda43dada7080a0f9"
+          }
+        }
+      ],
+      "parses": [
+        {
+          "inner_path": "20261216_CEIS.csv",
+          "parser": "transparencia.ceis.v1",
+          "reference_year": 2026,
+          "rows_read": 23549,
+          "rows_written": 23549,
+          "rows_rejected": 0
+        },
+        {
+          "inner_path": "20261216_CNEP.csv",
+          "parser": "transparencia.cnep.v1",
+          "reference_year": 2026,
+          "rows_read": 1890,
+          "rows_written": 1890,
+          "rows_rejected": 0
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-16T04:22:33.977925+00:00"
+  "updated_at": "2026-12-16T19:31:01.053499+00:00"
 }
